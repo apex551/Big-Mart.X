@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Big Mart.X is a gaming digital marketplace for authorized game downloads, mods, add-ons, subscriptions and gaming tools.">
   <meta name="theme-color" content="#f5faf6">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://khanesarmaye.com https://*.khanesarmaye.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://*.khanesarmaye.com; font-src 'self' data: https://fonts.gstatic.com https://*.khanesarmaye.com; img-src 'self' data: blob: https:; media-src 'self' data: blob: https:; connect-src 'self' https://*.supabase.co https://*.workers.dev https://call4.tgju.org https://call3.tgju.org https://api.allorigins.win https://corsproxy.io https://api.codetabs.com https://api.coingecko.com https://www.thesportsdb.com https://formsubmit.co https://*.khanesarmaye.com; frame-src https://*.khanesarmaye.com https://khanesarmaye.com; object-src 'none'; base-uri 'self'; form-action 'self' https://formsubmit.co">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://khanesarmaye.com https://*.khanesarmaye.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://*.khanesarmaye.com; font-src 'self' data: https://fonts.gstatic.com https://*.khanesarmaye.com; img-src 'self' data: blob: https:; media-src 'self' data: blob: https:; connect-src 'self' https://*.supabase.co https://*.workers.dev https://call4.tgju.org https://call3.tgju.org https://api.allorigins.win https://corsproxy.io https://api.codetabs.com https://api.coingecko.com https://open.er-api.com https://www.thesportsdb.com https://formsubmit.co https://*.khanesarmaye.com; frame-src https://*.khanesarmaye.com https://khanesarmaye.com; object-src 'none'; base-uri 'self'; form-action 'self' https://formsubmit.co">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta property="og:title" content="Big Mart.X — Gaming Digital Marketplace">
   <meta property="og:description" content="Discover games, authorized game files, mods, subscriptions and gaming tools.">
@@ -486,6 +486,24 @@ footer{background:#f0f7f1;border-color:#e0eae2;color:#65776b}
 @media(max-width:850px){.membership-grid{grid-template-columns:1fr}.member-card.featured{transform:none}}
 @media(max-width:700px){.hero{padding:76px 0 70px}.hero:before{width:180px;height:180px;right:3%;top:20%;opacity:.4}.nav{padding:14px 0}.nav-tools{gap:7px}.nav-tool,.admin-top{font-size:12px;padding:9px 10px}nav{gap:12px;font-size:13px}.membership-grid{gap:14px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+
+/* Big Mart.X marketplace expansion */
+#bmCurrency{font:700 12px inherit;padding:9px 10px;max-width:112px;cursor:pointer}
+.bm-panel{background:#fff;border:1px solid #dce9df;border-radius:22px;padding:24px;box-shadow:0 18px 55px #183d2410}
+.bm-modal{position:fixed;inset:0;z-index:120;background:#10271999;backdrop-filter:blur(8px);display:none;align-items:center;justify-content:center;padding:18px}
+.bm-modal.open{display:flex}.bm-modal-card{width:min(760px,100%);max-height:90vh;overflow:auto;background:#fff;border:1px solid #dce9df;border-radius:24px;padding:26px;box-shadow:0 30px 90px #0e2d1840;color:#17301f}
+.bm-modal-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:18px}
+.bm-close{border:0;background:#eff8f0;color:#245b35;border-radius:10px;padding:7px 12px;font-size:22px;cursor:pointer}
+.bm-form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.bm-field{display:flex;flex-direction:column;gap:6px;margin:8px 0}.bm-field label{font-size:13px;font-weight:750;color:#3c5844}.bm-field input,.bm-field select,.bm-field textarea{border:1px solid #d9e8dc;border-radius:11px;padding:12px;background:#f8fcf8;color:#183222;font:inherit;width:100%}
+.bm-choice{display:flex;gap:12px;flex-wrap:wrap;margin:14px 0}.bm-choice label{display:flex;gap:8px;align-items:center;border:1px solid #dce9df;border-radius:12px;padding:12px;cursor:pointer;background:#f8fcf8}
+.bm-action{border:0;border-radius:12px;background:linear-gradient(135deg,#16803d,#20a45b);color:white;padding:12px 18px;font-weight:800;cursor:pointer}.bm-action:disabled{opacity:.45;cursor:not-allowed}
+.bm-muted{color:#66796b;font-size:13px}.bm-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin:15px 0}.bm-stat{padding:16px;border:1px solid #deebe0;background:#f7fbf7;border-radius:15px}.bm-stat strong{font-size:24px;color:#176b36;display:block}
+.bm-table{width:100%;border-collapse:collapse;font-size:13px}.bm-table td,.bm-table th{padding:11px;border-bottom:1px solid #e5eee6;text-align:left}
+.bm-callout{padding:13px 15px;border-radius:13px;background:#eff9f1;border:1px solid #d2ead7;color:#235a32;font-size:13px;margin:12px 0}
+.bm-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.bm-tab{border:1px solid #dce9df;border-radius:20px;padding:8px 13px;background:#fff;color:#31543a;cursor:pointer}.bm-tab.active{background:#eaf7ed;border-color:#8ec99b}
+@media(max-width:650px){.bm-form-grid{grid-template-columns:1fr}.bm-modal-card{padding:18px}.nav-tools{flex-wrap:wrap}}
+
 </style>
 
 </head>
@@ -494,7 +512,7 @@ footer{background:#f0f7f1;border-color:#e0eae2;color:#65776b}
   <div class="wrap nav">
     <a class="brand" href="#home" aria-label="Big Mart.X home">Big Mart<span>.X</span></a>
     <nav aria-label="Main navigation"><a href="#home">Home</a><a href="#products">Game Store</a><a href="#membership">Membership</a><a href="#free">Freebies</a><a href="#about">About</a><a href="#contact">Support</a></nav>
-    <div class="nav-tools"><button class="nav-tool" id="openCart" type="button">Cart <span id="cartCount">0</span></button><button class="nav-tool" id="openDl" type="button">My downloads</button><button class="admin-top" id="adminGate" type="button" aria-label="Private administrator sign in">🔐 Admin Dashboard</button><a class="nav-cta" href="#products">Explore store ↗</a></div>
+    <div class="nav-tools"><select id="bmCurrency" class="nav-tool" aria-label="Display currency"><option value="USD">USD $</option><option value="EUR">EUR €</option><option value="IRR">IRR ﷼</option><option value="TOMAN">Toman تومان</option></select><button class="nav-tool" id="bmAccount">Account</button><button class="nav-tool" id="openCart" type="button">Cart <span id="cartCount">0</span></button><button class="nav-tool" id="openDl" type="button">My downloads</button><button class="admin-top" id="adminGate" type="button" aria-label="Private administrator sign in">🔐 Admin Dashboard</button><a class="nav-cta" href="#products">Explore store ↗</a></div>
   </div>
 </header>
 
@@ -505,7 +523,7 @@ footer{background:#f0f7f1;border-color:#e0eae2;color:#65776b}
       <h1>Your next game.<br><em>Your next level.</em></h1>
       <p>Explore a growing gaming library: game files, authorized mods, add-ons, memberships and digital gear. Find your platform, check compatibility and keep your downloads in one place.</p>
       <div class="hero-actions"><a class="btn" href="#products">Explore game library&nbsp; ↗</a><a class="btn secondary" href="#membership">View memberships</a></div>
-      <div class="trust"><span>Gaming-first catalog</span><span>Clear platform & version details</span><span>My downloads library</span></div><div class="price-range">Big Mart.X · Games, memberships & digital gaming gear</div>
+      <div class="trust"><span>Gaming-first catalog</span><span>Clear platform & version details</span><span>My downloads library</span></div><div class="price-range">Big Mart.X · Games, memberships & digital gaming gear · USD / EUR / IRR display</div>
     </div>
   </section>
 
@@ -691,7 +709,16 @@ const productInfo={
 };
 const productCards=[...document.querySelectorAll(".card")];
 const cart=[];
-const fmt=n=>new Intl.NumberFormat("en-US").format(n)+" تومان";
+let BM_CURRENCY = "USD";
+let BM_FX = null;
+function fmt(n){
+  const amount=Number(n)||0;
+  if(BM_CURRENCY==="IRR" ) return new Intl.NumberFormat("en-US",{maximumFractionDigits:0}).format(amount*10)+" ﷼";
+  if(BM_CURRENCY==="TOMAN") return new Intl.NumberFormat("en-US").format(amount)+" تومان";
+  if(BM_CURRENCY==="USD" && BM_FX?.IRR) return new Intl.NumberFormat("en-US",{style:"currency",currency:"USD",maximumFractionDigits:2}).format(amount*10/BM_FX.IRR);
+  if(BM_CURRENCY==="EUR" && BM_FX?.IRR && BM_FX?.EUR) return new Intl.NumberFormat("de-DE",{style:"currency",currency:"EUR",maximumFractionDigits:2}).format((amount*10/BM_FX.IRR)*BM_FX.EUR);
+  return new Intl.NumberFormat("en-US").format(amount)+" تومان";
+}
 const modal=document.getElementById("productModal");
 const EDITIONS=[{id:"standard",label:"Standard license",mult:1},{id:"extended",label:"Extended / commercial license",mult:1.8}];
 const FILE_META={slides:["game-save-config-pack.zip","Game Packs"],gamefiles:["game-files-pack.zip","ZIP archive"],mods:["game-mods.zip","ZIP archive"],resources:["digital-resources.zip","ZIP archive"],codes:["gaming-codes.txt","Text file"],custom:["gaming-setup-accessory-pack.zip","Game Packs"]};
@@ -794,7 +821,9 @@ function renderCart(){
  if(!cart.length){target.innerHTML='<p class="small-note">Your cart is empty.</p>';}
  else target.innerHTML=cart.map((x,i)=>`<div class="cart-line"><div><strong>${escH(x.title)}</strong><small>${x.edition==="extended"?"Extended license · ":""}${(x.files&&x.files.length)?fileObjs(x.key,x.files).map(f=>escH(f.file)).join(", ")+" · ":""}${fmt(x.amount)} × ${x.qty}</small></div><button class="details" data-remove="${i}" type="button">Remove</button></div>`).join("");
  target.querySelectorAll("[data-remove]").forEach(b=>b.addEventListener("click",()=>{cart.splice(Number(b.dataset.remove),1);renderCart();}));
- document.getElementById("cartTotal").textContent=fmt(cart.reduce((s,x)=>s+x.amount*x.qty,0));
+ const subtotal=cart.reduce((s,x)=>s+x.amount*x.qty,0),rate=window.bmLoyaltyRate?.()||0;
+ document.getElementById("cartTotal").textContent=fmt(subtotal*(1-rate));
+ document.querySelectorAll(".bm-cart-discount").forEach(el=>el.remove()); if(rate){document.getElementById("cartTotal").insertAdjacentHTML("beforebegin",'<div class="small-note bm-cart-discount" style="text-align:right;color:#16803d">30% loyalty reward · −'+fmt(subtotal*rate)+'</div>')}
 }
 function openOverlay(id){document.getElementById(id).classList.add("show")}
 document.getElementById("openCart").addEventListener("click",()=>{renderCart();openOverlay("cartOverlay");});
@@ -803,7 +832,8 @@ document.querySelectorAll("[data-close]").forEach(b=>b.addEventListener("click",
 document.querySelectorAll(".overlay").forEach(o=>o.addEventListener("click",e=>{if(e.target===o)o.classList.remove("show")}));
 document.getElementById("goCheckout").addEventListener("click",()=>{
  if(!cart.length){document.getElementById("cartItems").innerHTML='<p class="small-note">Add a product before checkout.</p>';return;}
- document.getElementById("checkoutSummary").innerHTML=cart.map(x=>`<div class="cart-line"><span>${escH(x.title)}${(x.files&&x.files.length)?" ("+x.files.length+(x.files.length===1?" file)":" files)"):""} × ${x.qty}</span><strong>${fmt(x.amount*x.qty)}</strong></div>`).join("")+`<div class="total-line"><span>Total</span><span>${fmt(cart.reduce((s,x)=>s+x.amount*x.qty,0))}</span></div>`;
+ const subtotal=cart.reduce((s,x)=>s+x.amount*x.qty,0),discountRate=window.bmLoyaltyRate?.()||0,discount=subtotal*discountRate;
+ document.getElementById("checkoutSummary").innerHTML=cart.map(x=>`<div class="cart-line"><span>${escH(x.title)}${(x.files&&x.files.length)?" ("+x.files.length+(x.files.length===1?" file)":" files)"):""} × ${x.qty}</span><strong>${fmt(x.amount*x.qty)}</strong></div>`).join("")+(discount?`<div class="total-line"><span>30% loyalty discount</span><span>−${fmt(discount)}</span></div>`:"")+`<div class="total-line"><span>Total</span><span>${fmt(subtotal-discount)}</span></div>`;
  document.getElementById("cartOverlay").classList.remove("show");document.getElementById("checkoutResult").textContent="";openOverlay("checkoutOverlay");
 });
 const NOVA_PAYMENT_START_ENDPOINT = ""; // Set to your deployed server/Edge Function URL after guardian-authorized gateway setup.
@@ -818,7 +848,7 @@ document.getElementById("checkoutForm").addEventListener("submit", async e=>{
   const payload={
     customerName:document.getElementById("buyerName").value.trim(),
     customerEmail:document.getElementById("buyerEmail").value.trim(),customerPhone:document.getElementById("buyerPhone").value.trim(),customerCountry:document.getElementById("buyerCountry").value.trim(),
-    items:cart.map(x=>({slug:x.key,quantity:x.qty,edition:x.edition,files:x.files||[]}))
+    items:cart.map(x=>({slug:x.key,quantity:x.qty,edition:x.edition,files:x.files||[]})), currency:BM_CURRENCY, loyaltyDiscountRequested:!!(window.bmLoyaltyRate?.())
   };
   result.textContent="Connecting to the secure payment provider…";
   try{
@@ -836,7 +866,7 @@ function supportReply(message){
  const m=message.toLowerCase();
  if(/what is nova|about nova|about the store|what do you sell|what.*nova/.test(m))return "Big Mart.X is a digital-product store for gamepacks templates, gaming-related resources, authorized mods and useful digital tools. Browse the Store section to see current listings and descriptions.";
  if(/nebula|who are you|what can you do|help/.test(m))return "I'm BM.X Support, the NOVA information guide. I can explain the store, product categories, sample prices, product details, the cart, checkout safety, admin access and download status. I cannot access private customer data or verify payments.";
- if(/price|cost|how much|تومان/.test(m))return "The current displayed sample prices are: Game Save & Configuration Packs 140,000 تومان; Game Files Pack 160,000 تومان; Game Mods Collection 130,000 تومان; Gaming Utilities & Tools 105,000 تومان; Gaming Codes 150,000 تومان; Gaming Setup & Accessory Packs 180,000 تومان. Check the product cards because the owner may update prices. Some listings are samples until the real products are uploaded.";
+ if(/price|cost|how much|تومان/.test(m))return "The current sample prices are stored in Toman and can be displayed in USD or EUR when live exchange rates are reachable: Game Save & Configuration Packs 140,000 تومان; Game Files Pack 160,000 تومان; Game Mods Collection 130,000 تومان; Gaming Utilities & Tools 105,000 تومان; Gaming Codes 150,000 تومان; Gaming Setup & Accessory Packs 180,000 تومان. Check the product cards because the owner may update prices. Some listings are samples until the real products are uploaded.";
  if(/category|categories|gaming|game|mod|digital tool/.test(m))return "NOVA currently groups listings into Presentation, Gaming, Mods & Add-ons, and Digital Resources. Each product page/card should explain what is included and any compatibility requirements. Only original or properly authorized files should be sold.";
  if(/powerpoint|slide|gamepacks/.test(m))return "Game Save & Configuration Packs is a gamepacks-template listing priced at 140,000 تومان in this sample catalogue. Its description mentions title, section, content, image and closing layouts for school, business and educational gamepackss. Confirm the actual file contents before purchase.";
  if(/custom design|custom slide/.test(m))return "Gaming Setup & Accessory Packs is a sample service listing priced at 180,000 تومان. The final scope, delivery format and timing should be agreed with the store owner before any order is accepted.";
@@ -1070,7 +1100,7 @@ function closeAdmin(){adm.classList.remove("show");document.body.style.overflow=
 function showView(){$("#admLogin").hidden=authed;$("#admDash").hidden=!authed;if(authed)renderAdmin();else{$("#admPass").value="";setTimeout(()=>$("#admPass").focus(),50)}}
 $("#offAdmin").onclick=openAdmin;
 // The old in-page password panel is not a security boundary. Use the separate Supabase Auth + RLS admin route.
-$("#adminGate").addEventListener("click",e=>{e.preventDefault();e.stopImmediatePropagation();window.location.href=new URL("admin/",window.location.href).href},true);
+/* Admin preview routing is handled by the marketplace panel below. */
 if($("#offAdmin"))$("#offAdmin").onclick=()=>{window.location.href=new URL("admin/",window.location.href).href};
 function tryLogin(){if(Date.now()<lockUntil){$("#admErr").textContent="Too many attempts. Wait "+Math.ceil((lockUntil-Date.now())/1000)+"s";return}
  if(hash($("#admPass").value)===PASS_HASH){authed=true;fails=0;$("#admErr").textContent="";showView()}else{fails++;$("#admErr").textContent="Wrong password";if(fails>=5){lockUntil=Date.now()+30000;fails=0}}}
@@ -1157,7 +1187,7 @@ window.nxzRefresh=function(){Object.keys(BASE).forEach(k=>{if(!productInfo[k])de
  const on=()=>!!(SB()&&NOVA_SUPABASE_ANON_KEY);
  const jget=(k,d)=>{try{const v=JSON.parse(localStorage.getItem(k));return v==null?d:v}catch(e){return d}};
  const jset=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
- const btnOpen=$("#openDl");if(btnOpen&&!on())btnOpen.style.display="none";
+ const btnOpen=$("#openDl");
  const body=$("#dlBody");
  const msg=(t,cls)=>{body.innerHTML="";const p=document.createElement("p");p.className=cls||"small-note";p.textContent=t;body.appendChild(p)};
  async function claim(order,token){
@@ -1220,6 +1250,74 @@ f.addEventListener("submit",async e=>{e.preventDefault();
 <script>
 /* Big Mart.X membership preview: no payment is collected in this static build. */
 document.querySelectorAll('[data-plan]').forEach(function(button){button.addEventListener('click',function(){var plan=button.getAttribute('data-plan');var note='The '+plan+' membership is a preview. Subscription price, benefits and payment will be enabled after the secure membership backend is configured.';if(typeof window.nxzToast==='function'){window.nxzToast(note)}else{alert(note)}})});
+</script>
+
+
+<div class="bm-modal" id="bmAccountModal" role="dialog" aria-modal="true" aria-labelledby="bmAccountTitle">
+ <div class="bm-modal-card">
+  <div class="bm-modal-head"><div><span class="eyebrow">BIG MART.X ID</span><h2 id="bmAccountTitle">Create your account</h2></div><button class="bm-close" data-bm-close="bmAccountModal" aria-label="Close">×</button></div>
+  <div class="bm-callout">Choose how you want to use the marketplace. You can shop as a customer, or apply to sell game files and digital products you own or are authorized to distribute.</div>
+  <form id="bmSignupForm">
+   <div class="bm-form-grid">
+    <div class="bm-field"><label for="bmName">Display name</label><input id="bmName" required maxlength="60" autocomplete="nickname" placeholder="Your store name"></div>
+    <div class="bm-field"><label for="bmEmail">Email</label><input id="bmEmail" type="email" required maxlength="120" autocomplete="email" placeholder="you@example.com"></div>
+   </div>
+   <div class="bm-field"><label>How will you use Big Mart.X?</label><div class="bm-choice"><label><input type="radio" name="bmRole" value="buyer" checked> I want to buy</label><label><input type="radio" name="bmRole" value="seller"> I want to sell too</label></div></div>
+   <div class="bm-field"><label for="bmSellerNote">If applying as a seller, what will you offer? (optional)</label><textarea id="bmSellerNote" rows="3" maxlength="500" placeholder="Game files, original mods, guides, add-ons…"></textarea></div>
+   <label class="bm-muted"><input type="checkbox" id="bmRights" required> I confirm I will only upload files I created or have permission to distribute, and will respect game publishers' licenses.</label>
+   <p class="bm-muted" style="margin:10px 0">Preview mode: this form stores a local demo profile only. Real accounts, seller approval and password sign-in require the secure authentication backend.</p>
+   <button class="bm-action" type="submit">Create preview profile</button><p id="bmSignupStatus" class="bm-muted" role="status"></p>
+  </form>
+ </div>
+</div>
+<div class="bm-modal" id="bmDashboardModal" role="dialog" aria-modal="true" aria-labelledby="bmDashboardTitle">
+ <div class="bm-modal-card">
+  <div class="bm-modal-head"><div><span class="eyebrow">PLAYER CENTER</span><h2 id="bmDashboardTitle">My dashboard</h2></div><button class="bm-close" data-bm-close="bmDashboardModal" aria-label="Close">×</button></div>
+  <div id="bmDashboardContent"></div>
+ </div>
+</div>
+<div class="bm-modal" id="bmAdminModal" role="dialog" aria-modal="true" aria-labelledby="bmAdminTitle">
+ <div class="bm-modal-card">
+  <div class="bm-modal-head"><div><span class="eyebrow">CONTROL ROOM</span><h2 id="bmAdminTitle">Big Mart.X Admin</h2></div><button class="bm-close" data-bm-close="bmAdminModal" aria-label="Close">×</button></div>
+  <div class="bm-callout">Admin access must be verified by Supabase Auth and database roles. A public HTML page cannot securely grant admin rights. This panel is a management preview until the backend is connected.</div>
+  <div class="bm-grid"><div class="bm-stat"><span>Seller applications</span><strong id="bmAdminSellers">0</strong></div><div class="bm-stat"><span>Customer profiles on this device</span><strong id="bmAdminUsers">0</strong></div><div class="bm-stat"><span>Loyalty reward</span><strong>30%</strong></div></div>
+  <h3>Seller applications</h3><div id="bmAdminSellerList" class="bm-muted">No local applications yet.</div>
+  <h3 style="margin-top:20px">Promote a user to admin</h3>
+  <div class="bm-field"><label for="bmPromoteEmail">User email</label><input id="bmPromoteEmail" type="email" placeholder="user@example.com"></div>
+  <button class="bm-action" id="bmPromoteBtn" type="button" disabled>Promote user (backend required)</button>
+  <p class="bm-muted">This action is intentionally disabled in the static preview. The secure SQL migration and server-side role check are included in the project bundle.</p>
+  <h3 style="margin-top:20px">Loyalty discount</h3><p class="bm-muted">Default preview rule: 30% off after 5 verified completed purchases. The threshold must be enforced by the payment server, not browser storage.</p>
+ </div>
+</div>
+<script>
+(function(){
+ const $=s=>document.querySelector(s), get=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}}, set=(k,v)=>localStorage.setItem(k,JSON.stringify(v));
+ const accountKey='bmx_profile_v1', usersKey='bmx_profiles_v1', sellersKey='bmx_seller_apps_v1';
+ function modal(id,on=true){$('#'+id)?.classList.toggle('open',on)}
+ document.querySelectorAll('[data-bm-close]').forEach(b=>b.addEventListener('click',()=>modal(b.dataset.bmClose,false)));
+ document.querySelectorAll('.bm-modal').forEach(m=>m.addEventListener('click',e=>{if(e.target===m)m.classList.remove('open')}));
+ const accountBtn=$('#bmAccount');
+ function openAccount(){const profile=get(accountKey,null);if(profile){renderDashboard();modal('bmDashboardModal')}else modal('bmAccountModal')}
+ accountBtn?.addEventListener('click',openAccount);
+ $('#bmSignupForm')?.addEventListener('submit',e=>{e.preventDefault();const role=$('input[name="bmRole"]:checked')?.value||'buyer';const profile={name:$('#bmName').value.trim(),email:$('#bmEmail').value.trim().toLowerCase(),role,createdAt:new Date().toISOString(),sellerStatus:role==='seller'?'pending':'none'};set(accountKey,profile);const users=get(usersKey,[]);if(!users.some(x=>x.email===profile.email))users.push(profile);set(usersKey,users);if(role==='seller'){const apps=get(sellersKey,[]);apps.push({email:profile.email,name:profile.name,note:$('#bmSellerNote').value.trim(),status:'pending',createdAt:profile.createdAt});set(sellersKey,apps)}$('#bmSignupStatus').textContent='Preview profile created. Opening your dashboard…';setTimeout(()=>{modal('bmAccountModal',false);renderDashboard();modal('bmDashboardModal')},250)});
+ function renderDashboard(){const p=get(accountKey,null),host=$('#bmDashboardContent');if(!p){host.innerHTML='<p class="bm-muted">Create an account first.</p>';return}const orders=get('nxz_orders',[]),apps=get(sellersKey,[]),myApp=apps.find(x=>x.email===p.email);host.innerHTML=`<div class="bm-grid"><div class="bm-stat"><span>Welcome</span><strong>${esc(p.name)}</strong></div><div class="bm-stat"><span>Account type</span><strong>${p.role==='seller'?'Buyer + Seller':'Customer'}</strong></div><div class="bm-stat"><span>Verified order records on this device</span><strong>${orders.length}</strong></div></div><div class="bm-callout">${p.role==='seller'?'Seller application: '+(myApp?.status||p.sellerStatus)+'. You can prepare listings while approval and file checks are pending.':'You are registered as a customer. You can apply to sell from account settings after secure account setup.'}</div><h3>My downloads</h3><p class="bm-muted">Verified purchases appear in the Downloads panel after the payment server confirms the order. The existing My downloads button opens your secure download history.</p><button class="bm-action" id="bmGoDownloads" type="button">Open my downloads</button><h3 style="margin-top:22px">Seller workspace</h3><p class="bm-muted">${p.role==='seller'?'Your seller application is recorded in this preview. Product publishing requires seller approval, file scanning, copyright checks and backend storage.':'Want to sell your own authorized game files? Sign up as a seller in the full account system.'}</p>${p.role==='seller'?`<form id="bmListingForm"><div class="bm-form-grid"><div class="bm-field"><label>Game / product title</label><input id="bmListingTitle" required maxlength=100 placeholder="Game title and edition"></div><div class="bm-field"><label>Price (USD)</label><input id="bmListingPrice" type="number" min=0.5 step=0.01 required placeholder="4.99"></div></div><div class="bm-field"><label>Description and compatibility</label><textarea id="bmListingDesc" rows=2 maxlength=600 required placeholder="Platform, version, file format, what is included…"></textarea></div><div class="bm-field"><label>Choose file (preview only)</label><input id="bmListingFile" type="file" accept=".zip,.7z,.rar,.pdf,.txt"></div><button class="bm-action" type="submit">Save listing draft</button><p class="bm-muted">File transfer and public listing activation require private object storage, malware scanning and seller approval.</p></form><div id="bmListingStatus" class="bm-muted"></div>`:''}`;$('#bmListingForm')?.addEventListener('submit',ev=>{ev.preventDefault();const f=$('#bmListingFile').files[0];const drafts=get('bmx_listing_drafts_v1',[]);drafts.push({seller:p.email,title:$('#bmListingTitle').value.trim(),priceUSD:Number($('#bmListingPrice').value),description:$('#bmListingDesc').value.trim(),fileName:f?.name||'',status:'draft',createdAt:new Date().toISOString()});set('bmx_listing_drafts_v1',drafts);$('#bmListingStatus').textContent='Listing draft saved on this device. It is not published or downloadable yet.';ev.target.reset()});$('#bmGoDownloads')?.addEventListener('click',()=>{$('#bmDashboardModal').classList.remove('open');$('#openDl')?.click()})}
+ // Currency display: prices are stored in Toman. USD/EUR are shown only when a live public FX feed responds.
+ const currency=$('#bmCurrency');
+ function repaintPrices(){document.querySelectorAll('.card').forEach((card,i)=>{const span=card.querySelector('.price');if(!span)return;const keys=['slides','gamefiles','mods','resources','codes','custom'];const key=keys[i];if(typeof productInfo!=="undefined"&&productInfo[key])span.textContent=fmt(productInfo[key].amount)});document.querySelectorAll('#cartTotal,#filesPrice,#modalPrice').forEach(el=>{if(el.dataset.rawAmount)el.textContent=fmt(Number(el.dataset.rawAmount))})}
+ async function loadFX(){try{const r=await fetch('https://open.er-api.com/v6/latest/USD',{cache:'no-store'});if(!r.ok)throw Error('fx');const j=await r.json();if(j.result!=='success'||!j.rates?.IRR||!j.rates?.EUR)throw Error('fx');BM_FX={IRR:j.rates.IRR,EUR:j.rates.EUR};if(currency){currency.disabled=false;currency.value=BM_CURRENCY='USD';repaintPrices()}}catch(e){BM_FX=null;if(currency){currency.value=BM_CURRENCY='TOMAN';currency.title='Live exchange rates are unavailable on this network; showing the base Toman price.'}repaintPrices()}}
+ currency?.addEventListener('change',()=>{const v=currency.value;if(v==='USD'||v==='EUR'){if(!BM_FX){currency.value='TOMAN';alert('Live exchange rates are not reachable right now. Toman prices remain available.');return}BM_CURRENCY=v}else BM_CURRENCY=v;repaintPrices()});
+ // Toman and Rial are separate display units; keep the store's original Toman base amounts.
+ const originalFmt=fmt;window.bmFormatPrice=originalFmt;
+ // Discount preview: five verified order-return records on this device; backend must recalculate at checkout.
+ window.bmLoyaltyRate=function(){return get('nxz_orders',[]).length>=5?0.30:0}
+ const goCheckout=$('#goCheckout');goCheckout?.addEventListener('click',()=>{const d=window.bmLoyaltyRate();if(d){const note=document.createElement('p');note.className='notice';note.textContent='30% loyalty discount preview applied after 5 verified purchases. The payment server must re-check eligibility.';$('#checkoutSummary')?.appendChild(note)}},true);
+ // Admin preview; no role is granted by local data.
+ $('#adminGate')?.addEventListener('click',e=>{e.preventDefault();e.stopImmediatePropagation();const apps=get(sellersKey,[]),users=get(usersKey,[]);$('#bmAdminSellers').textContent=apps.length;$('#bmAdminUsers').textContent=users.length;$('#bmAdminSellerList').innerHTML=(apps.length?apps.map(a=>`<div class="bm-callout"><strong>${esc(a.name)}</strong> · ${esc(a.email)}<br>${esc(a.note||'No description')}<br>Status: ${esc(a.status)}</div>`).join(''):'<p class="bm-muted">No local seller applications yet.</p>')+`<h3>Listing drafts</h3>`+(get('bmx_listing_drafts_v1',[]).map(a=>`<div class="bm-callout">${esc(a.title)} · $${Number(a.priceUSD).toFixed(2)} · ${esc(a.seller)} · ${esc(a.status)}</div>`).join('')||'<p class="bm-muted">No listing drafts.</p>');modal('bmAdminModal')},true);
+ function esc(x){return String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+ // Change the visible account action after a profile is created.
+ if(get(accountKey,null)&&accountBtn)accountBtn.textContent='My account';
+ loadFX();
+})();
 </script>
 
 </body>
