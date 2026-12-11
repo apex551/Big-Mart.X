@@ -1,0 +1,6 @@
+# Local secrets and deployment-specific values
+.env
+.env.*
+config.local.js
+# Keep the public project URL/key configuration under explicit review
+# config.js is intentionally not ignored because it contains only a publishable key placeholder.
