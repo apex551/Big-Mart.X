@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Big Mart.X is a gaming digital marketplace for authorized game downloads, mods, add-ons, subscriptions and gaming tools.">
   <meta name="theme-color" content="#f5faf6">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://khanesarmaye.com https://*.khanesarmaye.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://*.khanesarmaye.com; font-src 'self' data: https://fonts.gstatic.com https://*.khanesarmaye.com; img-src 'self' data: blob: https:; media-src 'self' data: blob: https:; connect-src 'self' https://*.supabase.co https://*.workers.dev https://call4.tgju.org https://call3.tgju.org https://api.allorigins.win https://corsproxy.io https://api.codetabs.com https://api.coingecko.com https://open.er-api.com https://www.thesportsdb.com https://formsubmit.co https://*.khanesarmaye.com; frame-src https://*.khanesarmaye.com https://khanesarmaye.com; object-src 'none'; base-uri 'self'; form-action 'self' https://formsubmit.co">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://khanesarmaye.com https://*.khanesarmaye.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://*.khanesarmaye.com; font-src 'self' data: https://fonts.gstatic.com https://*.khanesarmaye.com; img-src 'self' data: blob: https:; media-src 'self' data: blob: https:; connect-src 'self' https://*.supabase.co https://*.workers.dev https://call4.tgju.org https://call3.tgju.org https://api.allorigins.win https://corsproxy.io https://api.codetabs.com https://api.coingecko.com https://open.er-api.com https://www.thesportsdb.com https://formsubmit.co https://*.khanesarmaye.com; frame-src https://*.khanesarmaye.com https://khanesarmaye.com; object-src 'none'; base-uri 'self'; form-action 'self' https://formsubmit.co">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta property="og:title" content="Big Mart.X — Gaming Digital Marketplace">
   <meta property="og:description" content="Discover games, authorized game files, mods, subscriptions and gaming tools.">
@@ -353,6 +353,22 @@ h1 em{background-size:250% 100%;animation:nxzGrad 6s linear infinite}@keyframes 
 .car-wall.space{background:var(--nxz-car) center 30%/cover no-repeat,#05030f;animation:nxzDrift 30s ease-in-out infinite alternate}
 .car-wall.space:before{display:none}
 .car-wall.space:after{background:linear-gradient(180deg,#05030f88,#05030f55 35%,#05030fbb)}
+
+/* Big Mart.X community and catalogue search */
+.bmx-hidden{display:none!important}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.bmx-search{display:flex;gap:10px;max-width:760px;margin:24px auto 8px;padding:8px;border:1px solid #dbe9de;background:#fff;border-radius:16px;box-shadow:0 12px 35px #174b2410}
+.bmx-search input{flex:1;min-width:0;border:0;outline:0;background:transparent;padding:12px;color:#183522;font:inherit}
+.bmx-search button,.bmx-chat-form button{border:0;border-radius:11px;padding:11px 17px;background:#16803d;color:#fff;font-weight:800;cursor:pointer}
+.bmx-search-status{min-height:24px;text-align:center;color:#718174;font-size:13px;margin-bottom:12px}
+.bmx-community{padding:76px 0;background:linear-gradient(180deg,#f5faf6,#edf7ef)}
+.bmx-community-grid{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(270px,.8fr);gap:20px;align-items:start}
+.bmx-panel{background:#fff;border:1px solid #dceade;border-radius:22px;padding:22px;box-shadow:0 16px 45px #143c1a0c;color:#173522;min-width:0}
+.bmx-panel-head{display:flex;align-items:center;justify-content:space-between;gap:12px}.bmx-panel h3{font-size:23px;margin:4px 0 15px}.bmx-live-dot{font-size:12px;color:#188046;background:#eaf8ed;border-radius:30px;padding:7px 11px}
+.bmx-chat-log{height:320px;overflow:auto;background:#f5faf6;border:1px solid #e3eee5;border-radius:14px;padding:12px;margin:12px 0}
+.bmx-chat-item{padding:9px 11px;background:#fff;border:1px solid #e3eee5;border-radius:12px;margin:8px 0;overflow-wrap:anywhere}.bmx-chat-item small{display:block;color:#6b806f;font-size:11px}.bmx-chat-item p{margin:3px 0 0}.bmx-chat-form{display:grid;grid-template-columns:145px minmax(0,1fr) auto;gap:8px}.bmx-chat-form input,.bmx-chat-form select{min-width:0;border:1px solid #dce9df;border-radius:10px;padding:11px;background:#fff;color:#1b3524;font:inherit}
+.bmx-muted{color:#718174;font-size:12px}.bmx-player-card{padding:16px;border-radius:15px;background:linear-gradient(120deg,#102e22,#1a6640);color:#fff;display:flex;flex-direction:column;gap:5px;margin:10px 0}.bmx-player-card strong{font-size:20px}.bmx-player-card span{font-size:12px;color:#d4ead9}.bmx-quota{padding:13px;border-radius:13px;background:#eef8f0;display:flex;flex-direction:column;gap:3px;color:#1a6535;margin:12px 0}.bmx-quota span{font-size:12px}.bmx-tier-list{display:grid;gap:8px}.bmx-tier-list div{display:flex;flex-direction:column;padding:9px 0;border-bottom:1px solid #edf2ee}.bmx-tier-list b{font-size:13px}.bmx-tier-list span{font-size:11px;color:#718174}
+@media(max-width:760px){.bmx-community-grid{grid-template-columns:1fr}.bmx-chat-form{grid-template-columns:1fr 1fr}.bmx-chat-form input{grid-column:1/-1;grid-row:1}.bmx-chat-form button{grid-column:2}.bmx-search{margin-top:16px}.bmx-search button{padding:10px 12px}}
+
 </style>
 
 <style id="vortex-m-brand-theme">
@@ -511,7 +527,7 @@ footer{background:#f0f7f1;border-color:#e0eae2;color:#65776b}
 <header>
   <div class="wrap nav">
     <a class="brand" href="#home" aria-label="Big Mart.X home">Big Mart<span>.X</span></a>
-    <nav aria-label="Main navigation"><a href="#home">Home</a><a href="#products">Game Store</a><a href="#membership">Membership</a><a href="#free">Freebies</a><a href="#about">About</a><a href="#contact">Support</a></nav>
+    <nav aria-label="Main navigation"><a href="#home">Home</a><a href="#products">Game Store</a><a href="#community">Community</a><a href="#membership">Membership</a><a href="#free">Freebies</a><a href="#about">About</a><a href="#contact">Support</a></nav>
     <div class="nav-tools"><select id="bmCurrency" class="nav-tool" aria-label="Display currency"><option value="USD">USD $</option><option value="EUR">EUR €</option><option value="IRR">IRR ﷼</option><option value="TOMAN">Toman تومان</option></select><button class="nav-tool" id="bmAccount">Account</button><button class="nav-tool" id="openCart" type="button">Cart <span id="cartCount">0</span></button><button class="nav-tool" id="openDl" type="button">My downloads</button><button class="admin-top" id="adminGate" type="button" aria-label="Private administrator sign in">🔐 Admin Dashboard</button><a class="nav-cta" href="#products">Explore store ↗</a></div>
   </div>
 </header>
@@ -532,8 +548,9 @@ footer{background:#f0f7f1;border-color:#e0eae2;color:#65776b}
       <div class="section-top"><span class="eyebrow">BIG MART.X MEMBERSHIP</span><h2>One membership. More game time.</h2><p>Choose a membership concept that fits how you play. Plans are design previews until a secure subscription backend and payment provider are connected.</p></div>
       <div class="membership-grid">
         <article class="member-card"><span class="member-label">STARTER</span><h3>Player</h3><p class="member-desc">For players who want a simple member profile and a personal download library.</p><ul><li>Personal game library</li><li>Saved downloads</li><li>Member-only announcements</li></ul><button class="member-btn" type="button" data-plan="Player">Explore Player</button></article>
-        <article class="member-card featured"><span class="member-label">MOST POPULAR · PREVIEW</span><h3>Plus</h3><p class="member-desc">A richer membership concept for frequent players and collectors.</p><ul><li>Everything in Player</li><li>Member catalog collections</li><li>Early access to eligible releases</li><li>Priority support queue</li></ul><button class="member-btn" type="button" data-plan="Plus">Explore Plus</button></article>
-        <article class="member-card"><span class="member-label">ULTIMATE</span><h3>Elite</h3><p class="member-desc">For players who want the full membership experience as the catalog grows.</p><ul><li>Everything in Plus</li><li>Expanded member collections</li><li>Exclusive digital gear drops</li><li>Member profile highlights</li></ul><button class="member-btn" type="button" data-plan="Elite">Explore Elite</button></article>
+        <article class="member-card featured"><span class="member-label">MOST POPULAR · PREVIEW</span><h3>Plus</h3><p class="member-desc">A richer membership concept for frequent players and collectors.</p><ul><li>5 downloads per day</li><li>Custom chat fonts</li><li>Extra profile themes</li><li>Longer chat messages</li></ul><button class="member-btn" type="button" data-plan="Plus">Explore Plus</button></article>
+        <article class="member-card"><span class="member-label">KING</span><h3>King</h3><p class="member-desc">More daily downloads and a standout gamer identity.</p><ul><li>15 downloads per day</li><li>Custom gamer name tag</li><li>Chat name effects</li><li>Royal profile themes</li></ul><button class="member-btn" type="button" data-plan="King">Explore King</button></article>
+        <article class="member-card"><span class="member-label">TOP PLAYER</span><h3>King of Players</h3><p class="member-desc">The highest player tier for dedicated community members.</p><ul><li>30 downloads per day</li><li>All Plus and King style perks</li><li>Legend profile effect</li><li>Priority community features</li></ul><button class="member-btn" type="button" data-plan="King of Players">Explore King of Players</button></article>
       </div>
       <p class="member-footnote">No subscription is charged in this preview. Membership benefits, prices, regional availability and game licensing must be confirmed before launch.</p>
     </div>
@@ -542,6 +559,12 @@ footer{background:#f0f7f1;border-color:#e0eae2;color:#65776b}
   <section id="products">
     <div class="wrap">
       <div class="section-top"><span class="eyebrow">THE GAME LIBRARY</span><h2>Find your next game download</h2><p>Browse game files, authorized mods, add-ons and digital gaming resources.</p></div>
+      <form class="bmx-search" id="bmxGameSearch" role="search">
+        <label class="sr-only" for="bmxSearchInput">Search games and gaming files</label>
+        <input id="bmxSearchInput" type="search" placeholder="Search games, mods, platforms…" autocomplete="off" maxlength="80">
+        <button type="submit">Search games</button>
+      </form>
+      <p class="bmx-search-status" id="bmxSearchStatus" aria-live="polite">Search the published Big Mart.X catalogue.</p>
       <div class="filters">
         <button class="filter active" data-filter="all">All games & gear</button>
         <button class="filter" data-filter="gamepacks">Game Packs</button>
@@ -586,6 +609,27 @@ footer{background:#f0f7f1;border-color:#e0eae2;color:#65776b}
 <div class="vpn"><span class="badge">NORDVPN</span><h3>NordVPN</h3><p>Fast speeds and many extra security tools.</p><ul><li>NordLynx (WireGuard-based) speed</li><li>Audited no-logs policy</li><li>Threat Protection &amp; Meshnet</li><li>Up to 10 devices</li></ul><a class="btn" href="https://nordvpn.com" target="_blank" rel="noopener noreferrer">Visit NordVPN ↗</a></div>
 </div>
 <p class="small-note" style="text-align:center;margin-top:16px">Tip: download VPN apps only from the provider's official site or your phone's official app store, and avoid unknown "free VPN" apps. Check that using a VPN is legal where you live. Features and prices change — confirm them on the provider's site.</p></div></section>
+
+
+<section id="community" class="bmx-community">
+ <div class="wrap">
+  <div class="section-top"><span class="eyebrow">PLAYER COMMUNITY</span><h2>Find your squad. Share the game.</h2><p>Chat with other players, build your gamer profile and discover new releases.</p></div>
+  <div class="bmx-community-grid">
+   <article class="bmx-panel bmx-chat-panel">
+    <div class="bmx-panel-head"><div><span class="eyebrow">GENERAL LOBBY</span><h3>Gamer chat</h3></div><span class="bmx-live-dot">Community</span></div>
+    <div class="bmx-chat-log" id="bmxChatLog" aria-live="polite"><p class="bmx-muted">Connect your Supabase publishable key and sign in to join the lobby.</p></div>
+    <form id="bmxChatForm" class="bmx-chat-form"><select id="bmxChatFont" aria-label="Chat font"><option value="system">Default font</option><option value="orbitron">Orbitron · Plus</option><option value="oxanium">Oxanium · Plus</option><option value="mono">Mono · Plus</option></select><input id="bmxChatInput" maxlength="2400" placeholder="Write a friendly message…" autocomplete="off"><button type="submit">Send</button></form>
+    <p class="bmx-muted" id="bmxChatStatus">All players can chat. Paid tiers add style options and higher message limits.</p>
+   </article>
+   <aside class="bmx-panel bmx-player-panel">
+    <span class="eyebrow">PLAYER CARD</span><h3>Your gamer identity</h3>
+    <div id="bmxPlayerCard" class="bmx-player-card"><strong>Guest Player</strong><span>Sign in to edit your profile and see your tier.</span></div>
+    <div class="bmx-quota" id="bmxQuota"><strong>2 downloads per day</strong><span>Player tier · sign in to view your remaining quota.</span></div>
+    <div class="bmx-tier-list"><div><b>Player</b><span>2 downloads/day · basic chat</span></div><div><b>Plus</b><span>5/day · chat fonts · extra themes</span></div><div><b>King</b><span>15/day · name tag · chat effects</span></div><div><b>King of Players</b><span>30/day · all style perks</span></div></div>
+   </aside>
+  </div>
+ </div>
+</section>
 
 <section id="free"><div class="wrap"><div class="section-top"><span class="eyebrow">100% free</span><h2>Free downloads &amp; videos</h2><p>No payment, no account needed.</p></div>
 <div class="free-cta"><a class="btn-red" href="#freeGrid">🔥 FREE DOWNLOADS — CLICK HERE</a></div><div class="free-grid" id="freeGrid">
@@ -1261,12 +1305,15 @@ document.querySelectorAll('[data-plan]').forEach(function(button){button.addEven
    <div class="bm-form-grid">
     <div class="bm-field"><label for="bmName">Display name</label><input id="bmName" required maxlength="60" autocomplete="nickname" placeholder="Your store name"></div>
     <div class="bm-field"><label for="bmEmail">Email</label><input id="bmEmail" type="email" required maxlength="120" autocomplete="email" placeholder="you@example.com"></div>
+    <div class="bm-field"><label for="bmPassword">Password</label><input id="bmPassword" type="password" required minlength="8" maxlength="72" autocomplete="new-password" placeholder="At least 8 characters"></div>
    </div>
    <div class="bm-field"><label>How will you use Big Mart.X?</label><div class="bm-choice"><label><input type="radio" name="bmRole" value="buyer" checked> I want to buy</label><label><input type="radio" name="bmRole" value="seller"> I want to sell too</label></div></div>
    <div class="bm-field"><label for="bmSellerNote">If applying as a seller, what will you offer? (optional)</label><textarea id="bmSellerNote" rows="3" maxlength="500" placeholder="Game files, original mods, guides, add-ons…"></textarea></div>
    <label class="bm-muted"><input type="checkbox" id="bmRights" required> I confirm I will only upload files I created or have permission to distribute, and will respect game publishers' licenses.</label>
-   <p class="bm-muted" style="margin:10px 0">Preview mode: this form stores a local demo profile only. Real accounts, seller approval and password sign-in require the secure authentication backend.</p>
-   <button class="bm-action" type="submit">Create preview profile</button><p id="bmSignupStatus" class="bm-muted" role="status"></p>
+   <p class="bm-muted" style="margin:10px 0">Secure account mode: Supabase email/password sign-in is used when the publishable key is configured. Email confirmation may be required.</p>
+   <button class="bm-action" type="submit" id="bmxAuthSubmit">Create secure account</button>
+   <button class="bm-tab" type="button" id="bmxLoginMode">I already have an account · Sign in</button>
+   <p id="bmSignupStatus" class="bm-muted" role="status"></p>
   </form>
  </div>
 </div>
@@ -1320,5 +1367,8 @@ document.querySelectorAll('[data-plan]').forEach(function(button){button.addEven
 })();
 </script>
 
+<script src="/config.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="/community.js"></script>
 </body>
 </html>
