@@ -1,33 +1,44 @@
 # Big Mart.X — Gaming Marketplace
 
-A responsive gaming digital marketplace frontend with a white/green visual system.
+A responsive gaming marketplace frontend and Supabase backend foundation for authorized game downloads, game add-ons, mods, guides, subscriptions, and seller listings. No AI feature is included.
 
-## Included in this update
-- Buyer / seller intent during preview account creation.
-- Seller application and local listing-draft form.
-- Customer dashboard entry point and existing secure-download history entry point.
-- 30% loyalty-discount preview after 5 order records. The server must independently verify paid orders before applying it.
-- USD / EUR / IRR / Toman display selector. USD and EUR conversion uses a public exchange-rate feed; if that feed is blocked, the UI falls back to Toman. Prices are still stored in Toman in the current catalogue.
-- Admin management preview. Admin promotion is intentionally disabled in static HTML. The SQL migration includes a protected admin-only promotion function and seller-application review function.
-- Supabase SQL foundation for profiles, seller applications, listings, orders, download entitlements, admin promotion and loyalty discount calculation.
+## Project contents
 
-## Publish on GitHub Pages
-Upload `index.html` to the repository root. The `supabase/` folder is backend setup material and does not run on GitHub Pages.
+- `index.html` — existing storefront interface and preview interactions.
+- `supabase/migrations/001_marketplace_roles_loyalty.sql` — profiles, seller applications, listings, orders, entitlements, RLS policies, and loyalty calculation.
+- `supabase/migrations/002_verified_owner_accounts.sql` — private verified-owner allow-list and owner-controlled admin promotion.
+- `docs/PRODUCTION_READINESS.md` — setup and production launch checklist.
 
-## Important: preview vs production
-The account form and seller listing draft are local-device previews, not real multi-user accounts or uploads. The real system needs Supabase Auth, private Storage, Row Level Security, an Edge Function for seller/admin actions, payment-provider verification and server-generated short-lived download links.
+## Important status
 
-Never put a Supabase `service_role` key, payment secret, admin PIN, bank credentials or customer card details in this public repository. Only use the publishable/anon key in browser code, with strict RLS policies.
+This is **not yet ready to accept real payments or distribute private downloads**. The current storefront still contains preview/local-device account and seller flows. Configure Supabase Auth, private Storage, Edge Functions, a supported payment provider, moderation, and hosting before public transactional launch. GitHub Pages is static hosting and cannot provide those server-side security guarantees.
 
-## Seller and content policy
-Sellers may submit only original files or content they are legally authorized to distribute. A seller upload should remain pending until malware scanning, compatibility checks and rights review are complete.
+## Owner accounts
 
-## Loyalty discount
-Default rule in `supabase/migrations/001_marketplace_roles_loyalty.sql`: 30% after 5 successfully paid orders. Admins can adjust the threshold in `bmx_settings`. The checkout Edge Function must recalculate this rule on the server; never trust the discount amount sent by the browser.
+Apply both SQL migrations in order, create the two intended accounts in Supabase Auth, verify both inboxes, then add their exact addresses to `bmx_private.owner_email_allowlist` using the SQL Editor. The addresses are deliberately not embedded in this public repository. See `docs/PRODUCTION_READINESS.md`.
 
-## Currency
-The current sample catalogue stores base prices in Toman. USD and EUR are display conversions only, using a public rate feed when reachable. Before launch, choose the actual settlement currency and payment provider for the seller's country and customer regions. Exchange-rate conversion does not make a payment gateway available in every country.
+## Never commit secrets
+
+Do not put service-role keys, payment/webhook secrets, passwords, admin credentials, or customer payment data in this repository. Only the Supabase publishable/anon key may be used in browser code, with reviewed RLS policies.
+
+## Seller publishing
+
+Only approved sellers may submit listings, and listings must remain pending moderation until file safety and distribution rights are reviewed. Sellers must own the files or have explicit rights to distribute them.
 
 
-### First administrator
-Create the owner account in Supabase Auth, then run the one-time bootstrap statement described at the bottom of the SQL migration using the exact Auth user UUID. Thereafter, only an authenticated existing admin can promote another user through the protected RPC. Do not put an admin PIN or password in the HTML file.
+## Additional community foundation
+
+Apply database migrations in numeric order through `004_player_quotas_tiers_search_chat.sql`. The third migration adds public gamer profiles, a moderated community-chat data model, content reports, Plus creator-reward calculation, and subscription records. It is a backend foundation, not a finished community frontend or live payment integration. See `docs/PRODUCTION_READINESS.md` before launch.
+
+Language rollout requirements and the planned 55-language catalogue are documented in `docs/LOCALIZATION.md`. English is primary and Persian is second; the list is a rollout plan, not 55 completed translations.
+
+
+## Supabase project connection
+
+The supplied project URL is configured in `config.js`. Copy `config.example.js` if rebuilding the config and add only the project's publishable/anon key from Supabase Project Settings → API. Never use a secret/service_role key in browser code. Keep `config.js` private if you prefer not to publish the public project identifier/key; the key is not a secret, but all access still depends on correctly tested RLS.
+
+## Player tiers and download quota
+
+Migration 004 defines the initial product rules: Player = 2 downloads per UTC day; Plus = 5; King = 15; King of Players = 30. Plus unlocks approved chat fonts and additional profile themes. King and King of Players unlock gamer name tags and chat name effects. The quota counts paid entitlements once per entitlement per UTC day. The trusted `get-download` Edge Function MUST call `bmx_claim_download_quota(entitlement_id)` after verifying the signed-in user and paid order, and MUST refuse to create a signed URL when `allowed=false`. Do not trust a client-side counter. Free-file downloads need their own entitlement path before they are enabled.
+
+The current frontend can authenticate, search the active catalogue, display a quota, and use the General Lobby after configuration and migrations. Real chat sending uses the `bmx_send_chat_message` RPC; Realtime table publication and private-channel authorization must be verified in the Supabase dashboard. Membership purchases are not active until a lawful payment provider and verified webhook create subscription rows. The migration does not itself charge users or issue subscriptions.
